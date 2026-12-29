@@ -45,6 +45,6 @@ cd PandorasString-1.0.5-Linux-x86_64
 
 ## Feedback
 
-Please use the feedback button in the synth's Settings. Include your system, your DAW and its version, and whether you used the app or the plug-in.
+Please use the feedback button in the synth's Settings. There's no need to include system or DAW information, the report does that automatically. It would be nice to know what controller(s) you're using, though.
 
 Copyright thoughtForm. All rights reserved.
